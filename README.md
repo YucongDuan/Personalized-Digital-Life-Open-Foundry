@@ -1,5 +1,7 @@
 # DIKWP-LIFEFORGE 9.5
 
+Created by Yucong Duan (段玉聪).
+
 ## Personalized Digital Life Open Foundry
 
 DIKWP-LIFEFORGE 9.5 is a local-first, multi-life, owner-governed platform for building personalized digital-life instances. It does not reduce a person to style imitation. It operationalizes provenance, consent, reconstructive memory, DIKWP concept-semantic relations, purpose generation, competing world models, digital metabolism, dynamic identity, consequence return, branching and continuity capsules.
